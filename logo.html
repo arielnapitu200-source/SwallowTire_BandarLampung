@@ -1,0 +1,87 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Swallow Logo</title>
+  <style>
+    * {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+    }
+
+    body {
+      min-height: 100vh;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      background-color: #ffffff;
+      font-family: Arial, Helvetica, sans-serif;
+    }
+
+    .swallow-logo {
+      display: inline-flex;
+      align-items: center;
+      gap: 14px;
+      color: #ed1c24;
+      user-select: none;
+    }
+
+    .swallow-emblem {
+      width: 74px;
+      height: 74px;
+      flex-shrink: 0;
+      display: block;
+    }
+
+    .swallow-wordmark {
+      font-family: "Arial Black", "Impact", "Helvetica Neue", Arial, sans-serif;
+      font-weight: 900;
+      font-style: italic;
+      font-size: 56px;
+      line-height: 1;
+      letter-spacing: 1px;
+      color: #ed1c24;
+      transform: skewX(-6deg);
+    }
+  </style>
+</head>
+<body>
+  <div class="swallow-logo" aria-label="SWALLOW">
+    <!-- Emblem Lingkaran & Burung -->
+    <svg class="swallow-emblem" viewBox="0 0 120 120" fill="none" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Logo Swallow">
+      <!-- Lingkaran luar & dalam -->
+      <circle cx="60" cy="60" r="54" stroke="#ED1C24" stroke-width="5.5" />
+      <circle cx="60" cy="60" r="46" stroke="#ED1C24" stroke-width="2.2" />
+
+      <!-- Siluet burung menghadap ke atas dengan sayap melengkung -->
+      <path d="
+        M 60 22
+        C 63 29, 65 34, 69 38
+        C 78 44, 88 53, 91 66
+        C 93 75, 89 83, 82 88
+        C 83 80, 81 71, 75 64
+        C 71 59, 67 56, 65 55
+        C 66 66, 70 76, 79 84
+        C 72 84, 65 80, 60 74
+        C 55 80, 48 84, 41 84
+        C 50 76, 54 66, 55 55
+        C 53 56, 49 59, 45 64
+        C 39 71, 37 80, 38 88
+        C 31 83, 27 75, 29 66
+        C 32 53, 42 44, 51 38
+        C 55 34, 57 29, 60 22
+        Z
+      " fill="#ED1C24" />
+
+      <!-- Garis lengkung sayap dalam -->
+      <path d="M 48 46 C 41 52, 36 60, 35 70" stroke="#ED1C24" stroke-width="3.2" stroke-linecap="round" />
+      <path d="M 72 46 C 79 52, 84 60, 85 70" stroke="#ED1C24" stroke-width="3.2" stroke-linecap="round" />
+    </svg>
+
+    <!-- Teks SWALLOW -->
+    <span class="swallow-wordmark">SWALLOW</span>
+  </div>
+</body>
+</html>

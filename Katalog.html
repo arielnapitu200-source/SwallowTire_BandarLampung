@@ -1,0 +1,784 @@
+<!DOCTYPE html><html lang="id" class="scroll-smooth"><head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Katalog Produk, Harga &amp; Pembayaran — Swallow Tire &amp; Rubber</title>
+  <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+  <script id="tailwind-config">/** @type {import('tailwindcss').Config} */
+globalThis.tailwind = globalThis.tailwind || {};
+globalThis.tailwind.config = {
+  darkMode: 'class',
+  theme: {
+    extend: {
+      colors: {
+        'merah-performa': '#D9232E',
+        'on-merah-performa': '#FFFFFF',
+        'kuning-industri': '#F5A623',
+        'on-kuning-industri': '#111315',
+        'hitam-aspal': '#111315',
+        'on-hitam-aspal': '#FFFFFF',
+        'abu-gelap': '#1E2226',
+        'on-abu-gelap': '#FFFFFF',
+        'putih-bersih': '#FFFFFF',
+        'abu-terang': '#F4F5F7',
+        'hitam-pekat': '#1A1A1A',
+        'abu-teks': '#454749',
+        'garis-batas': '#E2E2E5',
+        'garis-gelap': '#2F3133',
+        'light-primary': '#D9232E',
+        'light-on-primary': '#FFFFFF',
+        'light-primary-container': '#FFEDEB',
+        'light-on-primary-container': '#410004',
+        'light-secondary': '#F5A623',
+        'light-on-secondary': '#111315',
+        'light-surface': '#FFFFFF',
+        'light-surface-container': '#F4F5F7',
+        'light-surface-container-high': '#E2E2E5',
+        'light-on-surface': '#1A1A1A',
+        'light-on-surface-variant': '#454749',
+        'light-outline': '#767779',
+        'light-outline-variant': '#E2E2E5',
+        'dark-primary': '#D9232E',
+        'dark-on-primary': '#FFFFFF',
+        'dark-surface': '#111315',
+        'dark-surface-container': '#1E2226',
+        'dark-surface-container-high': '#2F3133',
+        'dark-on-surface': '#FFFFFF',
+        'dark-on-surface-variant': '#C6C6C9',
+        'dark-outline': '#767779',
+        'dark-outline-variant': '#2F3133',
+      },
+      borderRadius: {
+        'none': '0px',
+        'sm': '2px',
+        'DEFAULT': '4px',
+        'md': '8px',
+        'lg': '12px',
+        'full': '9999px',
+      },
+      spacing: {
+        'gutter-xs': '4px',
+        'gutter-sm': '8px',
+        'gutter-md': '16px',
+        'gutter-lg': '24px',
+        'gutter-xl': '32px',
+        'section-md': '64px',
+        'section-lg': '80px',
+        'page-margin': '24px',
+      },
+      fontFamily: {
+        'display': ['"Barlow Condensed"', 'sans-serif'],
+        'headline': ['"Barlow Condensed"', 'sans-serif'],
+        'title': ['"Inter"', 'sans-serif'],
+        'body': ['"Inter"', 'sans-serif'],
+        'label': ['"Inter"', 'sans-serif'],
+        'mono': ['"JetBrains Mono"', 'monospace'],
+      },
+      fontSize: {
+        'display-lg': ['64px', { lineHeight: '68px', letterSpacing: '0.5px', fontWeight: '800' }],
+        'display-lg-mobile': ['32px', { lineHeight: '36px', letterSpacing: '0.25px', fontWeight: '800' }],
+        'display-md': ['48px', { lineHeight: '52px', letterSpacing: '0.5px', fontWeight: '800' }],
+        'display-md-mobile': ['28px', { lineHeight: '32px', letterSpacing: '0.25px', fontWeight: '800' }],
+        'headline-lg': ['36px', { lineHeight: '40px', letterSpacing: '0.5px', fontWeight: '700' }],
+        'headline-lg-mobile': ['26px', { lineHeight: '30px', letterSpacing: '0.25px', fontWeight: '700' }],
+        'headline-md': ['24px', { lineHeight: '28px', letterSpacing: '0.25px', fontWeight: '700' }],
+        'title-lg': ['20px', { lineHeight: '28px', letterSpacing: '-0.1px', fontWeight: '700' }],
+        'title-md': ['16px', { lineHeight: '24px', letterSpacing: '0px', fontWeight: '600' }],
+        'body-lg': ['16px', { lineHeight: '26px', letterSpacing: '0px', fontWeight: '400' }],
+        'body-md': ['14px', { lineHeight: '22px', letterSpacing: '0px', fontWeight: '400' }],
+        'label-lg': ['16px', { lineHeight: '20px', letterSpacing: '0.75px', fontWeight: '700' }],
+        'label-md': ['12px', { lineHeight: '16px', letterSpacing: '0.5px', fontWeight: '600' }],
+        'label-sm': ['11px', { lineHeight: '14px', letterSpacing: '0.5px', fontWeight: '600' }],
+        'mono-md': ['13px', { lineHeight: '18px', letterSpacing: '0px', fontWeight: '500' }],
+      },
+      transitionDuration: {
+        'state-change': '150ms',
+        'media-zoom': '300ms',
+        'surface-enter': '250ms',
+      },
+      transitionDelay: {
+        'state-change': '0ms',
+        'media-zoom': '0ms',
+        'surface-enter': '0ms',
+      },
+      transitionTimingFunction: {
+        'state-change': 'ease-out',
+        'media-zoom': 'cubic-bezier(0.2, 0, 0, 1)',
+        'surface-enter': 'cubic-bezier(0.2, 0, 0, 1)',
+      },
+    },
+  },
+};
+if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
+</script>
+  <link href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@700;800&amp;family=Inter:wght@400;600;700&amp;family=JetBrains+Mono:wght@500&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=block" rel="stylesheet">
+  <style>
+    .material-symbols-outlined, .material-symbols-rounded, .material-symbols-sharp, .material-icons {
+      display: inline-block;
+      width: 1em;
+      height: 1em;
+      line-height: 1 !important;
+      box-sizing: content-box;
+      overflow: hidden;
+      white-space: nowrap;
+      direction: ltr;
+      vertical-align: middle;
+    }
+    .chamfer-btn {
+      clip-path: polygon(0 0, calc(100% - 10px) 0, 100% 10px, 100% 100%, 10px 100%, 0 calc(100% - 10px));
+    }
+    .diagonal-stripe {
+      background-image: repeating-linear-gradient(
+        -45deg,
+        rgba(217, 35, 46, 0.14),
+        rgba(217, 35, 46, 0.14) 8px,
+        transparent 8px,
+        transparent 16px
+      );
+    }
+  </style>
+</head>
+<body class="min-h-[1024px] bg-light-surface text-light-on-surface font-body antialiased selection:bg-merah-performa selection:text-on-merah-performa" data-stitch-vh="min-h-[1024px]===min-h-screen">
+
+  <!-- TOP NAVIGATION BAR (STICKY - SHELL PARITY) -->
+  <header class="sticky top-0 z-50 bg-hitam-aspal text-on-hitam-aspal border-b border-garis-gelap">
+    <div class="max-w-[1280px] mx-auto px-gutter-md md:px-page-margin h-20 flex items-center justify-between gap-gutter-md">
+      <!-- Kiri: Logo Perusahaan -->
+      <a href="../beranda-utama/BerandaUtama.html" class="flex items-center gap-gutter-sm shrink-0">
+        <div class="w-10 h-10 flex items-center justify-center shrink-0">
+          <svg width="42" height="42" viewBox="0 0 200 200" xmlns="http://www.w3.org/2000/svg" class="w-10 h-10" aria-label="Logo Swallow Tire">
+            <circle cx="100" cy="100" r="88" fill="#ffffff" stroke="#d81e28" stroke-width="11"/>
+            <path d="M 100 32 L 111 49 C 155 60, 172 108, 134 152 C 146 118, 138 85, 113 77 C 118 96, 116 114, 108 128 C 118 142, 130 153, 143 160 C 125 160, 110 151, 100 139 C 90 151, 75 160, 57 160 C 70 153, 82 142, 92 128 C 84 114, 82 96, 87 77 C 62 85, 54 118, 66 152 C 28 108, 45 60, 89 49 Z" fill="#d81e28"/>
+          </svg>
+        </div>
+        <div class="flex flex-col">
+          <span class="font-display text-headline-md uppercase tracking-wider leading-none text-putih-bersih">Swallow TIRE</span>
+          <span class="font-label text-label-sm uppercase tracking-widest text-dark-on-surface-variant">PT Industri Karet Swallow</span>
+        </div>
+      </a>
+
+      <!-- Tengah: Menu Navigasi Desktop -->
+      <nav aria-label="Navigasi Utama" class="hidden lg:flex items-center gap-gutter-md xl:gap-gutter-lg">
+        <a href="Cover.html" class="font-label text-label-md uppercase text-dark-on-surface-variant hover:text-putih-bersih shrink-0 transition-colors duration-state-change">Beranda</a>
+        <a href="Cover.html" class="font-label text-label-md uppercase text-dark-on-surface-variant hover:text-putih-bersih shrink-0 transition-colors duration-state-change">Tentang Kami</a>
+        <a href="Produk.html" class="font-label text-label-md uppercase text-putih-bersih border-b-2 border-merah-performa pb-1 shrink-0 transition-colors duration-state-change">Produk</a>
+        <a href="Cover.html" class="font-label text-label-md uppercase text-dark-on-surface-variant hover:text-putih-bersih shrink-0 transition-colors duration-state-change">Teknologi &amp; Kualitas</a>
+        <a href="Cover.html" class="font-label text-label-md uppercase text-dark-on-surface-variant hover:text-putih-bersih shrink-0 transition-colors duration-state-change">Video Iklan</a>
+        <a href="Cover.html" class="font-label text-label-md uppercase text-dark-on-surface-variant hover:text-putih-bersih shrink-0 transition-colors duration-state-change">Jaringan Dealer</a>
+        <a href="Cover.html" class="font-label text-label-md uppercase text-dark-on-surface-variant hover:text-putih-bersih shrink-0 transition-colors duration-state-change">Berita</a>
+        <a href="Cover.html" class="font-label text-label-md uppercase text-dark-on-surface-variant hover:text-putih-bersih shrink-0 transition-colors duration-state-change">Hubungi Kami</a>
+      </nav>
+
+      <!-- Kanan: Pencarian Cepat, Cari Ban, Pemilih Bahasa -->
+      <div class="flex items-center gap-gutter-sm shrink-0">
+        <button id="quickSearchToggle" data-component-id="button-icon" data-component-type="button" data-component-variant="icon" type="button" aria-label="Pencarian cepat katalog" class="inline-flex items-center justify-center w-10 h-10 rounded-sm border border-garis-gelap bg-abu-gelap text-putih-bersih shrink-0 transition-colors duration-state-change hover:border-merah-performa hover:text-merah-performa">
+          <span class="material-symbols-outlined">search</span>
+        </button>
+
+        <a href="#pembayaran-va" data-component-id="button-nav-finder" data-component-type="button" data-component-variant="with-icon" class="chamfer-btn hidden sm:inline-flex items-center justify-center gap-gutter-xs h-10 px-gutter-md bg-merah-performa text-on-merah-performa font-headline uppercase tracking-wider shrink-0 transition-colors duration-state-change hover:bg-putih-bersih hover:text-hitam-aspal">
+          <span class="material-symbols-outlined text-label-lg" aria-hidden="true">account_balance</span>
+          <span data-design-text-token="label-lg" class="text-label-lg">Bayar VA</span>
+        </a>
+
+        <div class="hidden sm:flex items-center border border-garis-gelap rounded-sm overflow-hidden shrink-0">
+          <button type="button" data-lang="ID" class="lang-btn px-gutter-sm py-gutter-xs bg-merah-performa text-on-merah-performa font-label text-label-md uppercase">ID</button>
+          <button type="button" data-lang="EN" class="lang-btn px-gutter-sm py-gutter-xs bg-abu-gelap text-dark-on-surface-variant font-label text-label-md uppercase hover:text-putih-bersih">EN</button>
+        </div>
+
+        <button id="mobileMenuBtn" type="button" aria-label="Buka menu navigasi" class="lg:hidden inline-flex items-center justify-center w-10 h-10 rounded-sm border border-garis-gelap bg-abu-gelap text-putih-bersih shrink-0">
+          <span class="material-symbols-outlined">menu</span>
+        </button>
+      </div>
+    </div>
+
+    <!-- Mobile Navigation Drawer -->
+    <div id="mobileMenuDrawer" class="hidden lg:hidden border-t border-garis-gelap bg-abu-gelap px-gutter-md py-gutter-md">
+      <nav class="flex flex-col gap-gutter-sm">
+        <a href="Cover.html" class="font-label text-label-md uppercase text-dark-on-surface-variant py-gutter-xs border-b border-garis-gelap">Beranda</a>
+        <a href="Cover.html" class="font-label text-label-md uppercase text-dark-on-surface-variant py-gutter-xs border-b border-garis-gelap">Tentang Kami</a>
+        <a href="Produk.html" class="font-label text-label-md uppercase text-putih-bersih py-gutter-xs border-b border-garis-gelap">Produk</a>
+        <a href="Cover.html" class="font-label text-label-md uppercase text-dark-on-surface-variant py-gutter-xs border-b border-garis-gelap">Teknologi &amp; Kualitas</a>
+        <a href="Cover.html" class="font-label text-label-md uppercase text-dark-on-surface-variant py-gutter-xs border-b border-garis-gelap">Video Iklan</a>
+        <a href="Cover.html" class="font-label text-label-md uppercase text-dark-on-surface-variant py-gutter-xs border-b border-garis-gelap">Jaringan Dealer</a>
+        <a href="Cover.html" class="font-label text-label-md uppercase text-dark-on-surface-variant py-gutter-xs border-b border-garis-gelap">Berita</a>
+        <a href="Cover.html" class="font-label text-label-md uppercase text-dark-on-surface-variant py-gutter-xs">Hubungi Kami</a>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <!-- HEADER KATALOG + QR BARCODE WEBSITE -->
+    <section class="bg-hitam-aspal text-on-hitam-aspal py-section-md border-b border-garis-gelap relative overflow-hidden">
+      <div class="absolute inset-0 diagonal-stripe opacity-20 pointer-events-none"></div>
+      <div class="relative z-10 max-w-[1280px] mx-auto px-gutter-md md:px-page-margin grid grid-cols-1 lg:grid-cols-12 gap-gutter-xl items-center">
+        <div class="lg:col-span-8 flex flex-col gap-gutter-md">
+          <div class="inline-flex items-center gap-gutter-sm self-start px-gutter-sm py-gutter-xs bg-abu-gelap border-l-4 border-merah-performa">
+            <span class="font-label text-label-md uppercase tracking-widest text-kuning-industri" data-design-text-token="label-md">KATALOG RESMI &amp; DAFTAR HARGA 2026</span>
+          </div>
+          <h1 class="font-display text-display-lg-mobile md:text-display-lg uppercase text-putih-bersih text-balance" data-design-text-token="display-lg">
+            KATALOG PRODUK, HARGA &amp; PEMBAYARAN VIRTUAL ACCOUNT
+          </h1>
+          <p class="font-body text-body-lg text-dark-on-surface-variant max-w-prose" data-design-text-token="body-lg">
+            Pilih seri ban sesuai spesifikasi kendaraan Anda, lihat estimasi harga resmi (HET), lalu selesaikan pemesanan langsung menggunakan Virtual Account bank nasional.
+          </p>
+        </div>
+
+        <!-- Barcode / QR Code Website Resmi -->
+        <div class="lg:col-span-4 bg-abu-gelap border border-garis-gelap rounded-sm p-gutter-lg flex items-center gap-gutter-md">
+          <div class="bg-putih-bersih p-gutter-sm rounded-sm shrink-0">
+            <a id="catalogQrLink" href="Katalog.html" target="_blank" rel="noopener noreferrer" aria-label="Buka katalog produk Swallow Tire">
+              <img id="catalogQrCode" src="" alt="QR code untuk membuka katalog produk Swallow Tire" width="96" height="96" class="w-24 h-24 hidden" loading="lazy">
+              <span id="catalogQrUnavailable" class="hidden w-24 h-24 items-center justify-center text-center font-label text-label-sm text-hitam-pekat">QR aktif setelah situs di-host</span>
+            </a>
+          </div>
+          <div class="flex flex-col gap-gutter-xs">
+            <span class="font-label text-label-md uppercase text-kuning-industri">BARCODE WEBSITE</span>
+            <h2 class="font-headline text-headline-md uppercase text-putih-bersih">Pindai Akses Cepat</h2>
+            <p id="catalogUrlDisplay" class="font-mono text-mono-md text-dark-on-surface-variant break-all">Memuat tautan katalog...</p>
+            <button id="copyWebUrlBtn" type="button" class="self-start mt-gutter-xs px-gutter-sm py-gutter-xs bg-hitam-aspal border border-garis-gelap rounded-sm font-label text-label-md uppercase text-putih-bersih hover:border-merah-performa">
+              Salin Tautan
+            </button>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- KATALOG PRODUK + HARGA -->
+    <section id="daftar-produk" class="py-section-md bg-putih-bersih border-b border-garis-batas">
+      <div class="max-w-[1280px] mx-auto px-gutter-md md:px-page-margin">
+        <div class="flex flex-col md:flex-row md:items-center justify-between gap-gutter-md mb-gutter-xl">
+          <div>
+            <span class="font-label text-label-md uppercase text-merah-performa tracking-widest">HARGA RESMI PABRIK (HET)</span>
+            <h2 class="font-display text-display-md-mobile md:text-display-md uppercase text-hitam-pekat mt-gutter-xs">
+              KATALOG PRODUK &amp; HARGA
+            </h2>
+          </div>
+
+          <!-- Filter Tabs -->
+          <div class="flex flex-wrap items-center gap-gutter-xs">
+            <a href="Produk.html" class="px-gutter-md py-gutter-sm bg-hitam-aspal text-on-hitam-aspal font-label text-label-md uppercase rounded-sm hover:bg-merah-performa transition-colors">
+              Lihat Katalog Ban Motor
+            </a>
+            <button type="button" data-filter="all" class="cat-filter-btn px-gutter-md py-gutter-sm bg-merah-performa text-on-merah-performa font-label text-label-md uppercase rounded-sm">Semua</button>
+            <button type="button" data-filter="motor" class="cat-filter-btn px-gutter-md py-gutter-sm bg-abu-terang text-hitam-pekat font-label text-label-md uppercase rounded-sm hover:bg-garis-batas">Motor</button>
+            <button type="button" data-filter="sepeda" class="cat-filter-btn px-gutter-md py-gutter-sm bg-abu-terang text-hitam-pekat font-label text-label-md uppercase rounded-sm hover:bg-garis-batas">Sepeda</button>
+            <button type="button" data-filter="komersial" class="cat-filter-btn px-gutter-md py-gutter-sm bg-abu-terang text-hitam-pekat font-label text-label-md uppercase rounded-sm hover:bg-garis-batas">Komersial &amp; OTR</button>
+          </div>
+        </div>
+
+        <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-gutter-lg items-stretch">
+          <!-- Produk 1 -->
+          <article data-cat="motor" class="product-item bg-putih-bersih border border-garis-batas rounded-sm p-gutter-lg flex flex-col justify-between gap-gutter-md hover:border-merah-performa transition-colors">
+            <div class="flex items-start justify-between gap-gutter-sm">
+              <div>
+                <span class="font-mono text-mono-md text-merah-performa">SB-117</span>
+                <h3 class="font-headline text-headline-md uppercase text-hitam-pekat">Street Enduro 110/80-17</h3>
+              </div>
+              <span class="px-gutter-sm py-gutter-xs bg-kuning-industri text-on-kuning-industri font-label text-label-md rounded-sm uppercase shrink-0">MOTOR</span>
+            </div>
+            <div class="aspect-[4/3] bg-abu-terang rounded-sm overflow-hidden">
+              <img src="SB-117.jpeg" alt="SB-117 Street Enduro" class="w-full h-full object-cover">
+            </div>
+            <div class="flex flex-col gap-gutter-xs">
+              <span class="font-body text-body-md text-abu-teks">Dual Sport Tubeless • Ring 17&#34;</span>
+              <div class="font-display text-headline-lg text-hitam-pekat tabular-nums">Rp 345.000</div>
+            </div>
+            <button type="button" data-name="SB-117 Street Enduro (110/80-17)" data-price="345000" class="select-va-btn chamfer-btn w-full py-gutter-sm px-gutter-md bg-hitam-aspal text-on-hitam-aspal font-headline text-label-lg uppercase tracking-wider hover:bg-merah-performa transition-colors">
+              Pilih &amp; Bayar VA
+            </button>
+          </article>
+
+          <!-- Produk 2 -->
+          <article data-cat="motor" class="product-item bg-putih-bersih border border-garis-batas rounded-sm p-gutter-lg flex flex-col justify-between gap-gutter-md hover:border-merah-performa transition-colors">
+            <div class="flex items-start justify-between gap-gutter-sm">
+              <div>
+                <span class="font-mono text-mono-md text-merah-performa">SC-109</span>
+                <h3 class="font-headline text-headline-md uppercase text-hitam-pekat">Urban Grip 90/90-14</h3>
+              </div>
+              <span class="px-gutter-sm py-gutter-xs bg-kuning-industri text-on-kuning-industri font-label text-label-md rounded-sm uppercase shrink-0">MOTOR</span>
+            </div>
+            <div class="aspect-[4/3] bg-abu-terang rounded-sm overflow-hidden">
+              <img src="SC-109.jpeg" alt="Urban Grip 90/90-14" class="w-full h-full object-cover">
+            </div>
+            <div class="flex flex-col gap-gutter-xs">
+              <span class="font-body text-body-md text-abu-teks">Matic Tubeless • Ring 14&#34;</span>
+              <div class="font-display text-headline-lg text-hitam-pekat tabular-nums">Rp 215.000</div>
+            </div>
+            <button type="button" data-name="SC-109 Urban Grip (90/90-14)" data-price="215000" class="select-va-btn chamfer-btn w-full py-gutter-sm px-gutter-md bg-hitam-aspal text-on-hitam-aspal font-headline text-label-lg uppercase tracking-wider hover:bg-merah-performa transition-colors">
+              Pilih &amp; Bayar VA
+            </button>
+          </article>
+
+          <!-- Produk 3 -->
+          <article data-cat="sepeda" class="product-item bg-putih-bersih border border-garis-batas rounded-sm p-gutter-lg flex flex-col justify-between gap-gutter-md hover:border-merah-performa transition-colors">
+            <div class="flex items-start justify-between gap-gutter-sm">
+              <div>
+                <span class="font-mono text-mono-md text-merah-performa">SA-281</span>
+                <h3 class="font-headline text-headline-md uppercase text-hitam-pekat">Terra MTB 27.5 × 2.25</h3>
+              </div>
+              <span class="px-gutter-sm py-gutter-xs bg-merah-performa text-on-merah-performa font-label text-label-md rounded-sm uppercase shrink-0">SEPEDA</span>
+            </div>
+            <div class="aspect-[4/3] bg-abu-terang rounded-sm overflow-hidden">
+              <img src="SA-281.jpeg" alt="SA-281 Terra MTB 27.5 x 2.25" class="w-full h-full object-cover">
+            </div>
+            <div class="flex flex-col gap-gutter-xs">
+              <span class="font-body text-body-md text-abu-teks">MTB &amp; E-Bike Kevlar • 27.5&#34;</span>
+              <div class="font-display text-headline-lg text-hitam-pekat tabular-nums">Rp 185.000</div>
+            </div>
+            <button type="button" data-name="SA-281 Terra MTB (27.5 x 2.25)" data-price="185000" class="select-va-btn chamfer-btn w-full py-gutter-sm px-gutter-md bg-hitam-aspal text-on-hitam-aspal font-headline text-label-lg uppercase tracking-wider hover:bg-merah-performa transition-colors">
+              Pilih &amp; Bayar VA
+            </button>
+          </article>
+
+          <!-- Produk 4 -->
+          <article data-cat="komersial" class="product-item bg-putih-bersih border border-garis-batas rounded-sm p-gutter-lg flex flex-col justify-between gap-gutter-md hover:border-merah-performa transition-colors">
+            <div class="flex items-start justify-between gap-gutter-sm">
+              <div>
+                <span class="font-mono text-mono-md text-merah-performa">S-308</span>
+                <h3 class="font-headline text-headline-md uppercase text-hitam-pekat">Cargo Heavy 195R15C</h3>
+              </div>
+              <span class="px-gutter-sm py-gutter-xs bg-kuning-industri text-on-kuning-industri font-label text-label-md rounded-sm uppercase shrink-0">NIAGA</span>
+            </div>
+            <div class="aspect-[4/3] bg-abu-terang rounded-sm overflow-hidden">
+              <img src="S-308.jpeg" alt="S-308 Cargo Heavy Duty" class="w-full h-full object-cover">
+            </div>
+            <div class="flex flex-col gap-gutter-xs">
+              <span class="font-body text-body-md text-abu-teks">Truk Ringan 8-Ply • Ring 15&#34;</span>
+              <div class="font-display text-headline-lg text-hitam-pekat tabular-nums">Rp 1.150.000</div>
+            </div>
+            <button type="button" data-name="S-308 Cargo Heavy (195R15C)" data-price="1150000" class="select-va-btn chamfer-btn w-full py-gutter-sm px-gutter-md bg-hitam-aspal text-on-hitam-aspal font-headline text-label-lg uppercase tracking-wider hover:bg-merah-performa transition-colors">
+              Pilih &amp; Bayar VA
+            </button>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- KATALOG PRODUK BAN UNGGULAN -->
+    <section id="katalog-produk" class="py-section-md bg-putih-bersih border-b border-garis-batas">
+      <div class="max-w-[1280px] mx-auto px-gutter-md md:px-page-margin">
+        <div class="mb-gutter-xl">
+          <span class="font-label text-label-md uppercase text-merah-performa tracking-widest">KATALOG UNGGULAN</span>
+          <h2 class="font-display text-display-md-mobile md:text-display-md uppercase text-hitam-pekat mt-gutter-xs">Pilihan Ban &amp; Spesifikasi</h2>
+        </div>
+
+        <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-gutter-lg items-stretch">
+          <article class="bg-hitam-aspal text-on-hitam-aspal border border-garis-gelap rounded-sm p-gutter-lg flex flex-col justify-between gap-gutter-md hover:border-merah-performa transition-colors">
+            <div>
+              <div class="flex items-center justify-between gap-gutter-sm mb-gutter-md">
+                <span class="font-label text-label-md uppercase tracking-wider px-gutter-sm py-gutter-xs bg-kuning-industri text-on-kuning-industri rounded-sm">MOTOR</span>
+                <span class="font-mono text-mono-md text-dark-on-surface-variant">SB-117</span>
+              </div>
+              <div class="aspect-[4/3] bg-abu-gelap mb-gutter-md overflow-hidden">
+                <img src="SB-117.jpeg" alt="SB-117 Street Enduro 110/80-17" class="w-full h-full object-cover">
+              </div>
+              <p class="font-body text-body-md text-dark-on-surface-variant">Street Enduro 110/80-17</p>
+              <h3 class="font-headline text-headline-md uppercase text-putih-bersih">SB-117 Street Enduro</h3>
+              <p class="font-body text-body-md text-dark-on-surface-variant mt-gutter-xs">Dual Sport Tubeless • Ring 17"</p>
+            </div>
+            <div class="pt-gutter-md border-t border-garis-gelap">
+              <p class="font-label text-label-sm text-dark-on-surface-variant">Harga</p>
+              <p class="font-display text-headline-lg text-kuning-industri mb-gutter-md">Rp 345.000</p>
+              <button type="button" onclick="pilihProduk('SB-117 Street Enduro (110/80-17)', 345000)" class="chamfer-btn w-full py-gutter-sm px-gutter-md bg-merah-performa text-on-merah-performa font-headline text-label-lg uppercase tracking-wider hover:bg-putih-bersih hover:text-hitam-aspal transition-colors">
+                Pilih &amp; Bayar VA
+              </button>
+            </div>
+          </article>
+
+          <article class="bg-hitam-aspal text-on-hitam-aspal border border-garis-gelap rounded-sm p-gutter-lg flex flex-col justify-between gap-gutter-md hover:border-merah-performa transition-colors">
+            <div>
+              <div class="flex items-center justify-between gap-gutter-sm mb-gutter-md">
+                <span class="font-label text-label-md uppercase tracking-wider px-gutter-sm py-gutter-xs bg-kuning-industri text-on-kuning-industri rounded-sm">MOTOR</span>
+                <span class="font-mono text-mono-md text-dark-on-surface-variant">SC-109</span>
+              </div>
+              <div class="aspect-[4/3] bg-abu-gelap mb-gutter-md overflow-hidden">
+                <img src="SC-109.jpeg" alt="SC-109 Urban Grip 90/90-14" class="w-full h-full object-cover">
+              </div>
+              <p class="font-body text-body-md text-dark-on-surface-variant">Urban Grip 90/90-14</p>
+              <h3 class="font-headline text-headline-md uppercase text-putih-bersih">SC-109 Urban Grip Matic</h3>
+              <p class="font-body text-body-md text-dark-on-surface-variant mt-gutter-xs">Matic Tubeless • Ring 14"</p>
+            </div>
+            <div class="pt-gutter-md border-t border-garis-gelap">
+              <p class="font-label text-label-sm text-dark-on-surface-variant">Harga</p>
+              <p class="font-display text-headline-lg text-kuning-industri mb-gutter-md">Rp 215.000</p>
+              <button type="button" onclick="pilihProduk('SC-109 Urban Grip Matic (90/90-14)', 215000)" class="chamfer-btn w-full py-gutter-sm px-gutter-md bg-merah-performa text-on-merah-performa font-headline text-label-lg uppercase tracking-wider hover:bg-putih-bersih hover:text-hitam-aspal transition-colors">
+                Pilih &amp; Bayar VA
+              </button>
+            </div>
+          </article>
+
+          <article class="bg-hitam-aspal text-on-hitam-aspal border border-garis-gelap rounded-sm p-gutter-lg flex flex-col justify-between gap-gutter-md hover:border-merah-performa transition-colors">
+            <div>
+              <div class="flex items-center justify-between gap-gutter-sm mb-gutter-md">
+                <span class="font-label text-label-md uppercase tracking-wider px-gutter-sm py-gutter-xs bg-merah-performa text-on-merah-performa rounded-sm">SEPEDA</span>
+                <span class="font-mono text-mono-md text-dark-on-surface-variant">SA-281</span>
+              </div>
+              <div class="aspect-[4/3] bg-abu-gelap mb-gutter-md overflow-hidden">
+                <img src="SA-281.jpeg" alt="SA-281 Terra MTB 27.5 x 2.25" class="w-full h-full object-cover">
+              </div>
+              <p class="font-body text-body-md text-dark-on-surface-variant">Terra MTB 27.5 × 2.25</p>
+              <h3 class="font-headline text-headline-md uppercase text-putih-bersih">SA-281 Terra MTB Pro</h3>
+              <p class="font-body text-body-md text-dark-on-surface-variant mt-gutter-xs">MTB &amp; E-Bike Kevlar • 27.5"</p>
+            </div>
+            <div class="pt-gutter-md border-t border-garis-gelap">
+              <p class="font-label text-label-sm text-dark-on-surface-variant">Harga</p>
+              <p class="font-display text-headline-lg text-kuning-industri mb-gutter-md">Rp 185.000</p>
+              <button type="button" onclick="pilihProduk('SA-281 Terra MTB Pro (27.5 × 2.25)', 185000)" class="chamfer-btn w-full py-gutter-sm px-gutter-md bg-merah-performa text-on-merah-performa font-headline text-label-lg uppercase tracking-wider hover:bg-putih-bersih hover:text-hitam-aspal transition-colors">
+                Pilih &amp; Bayar VA
+              </button>
+            </div>
+          </article>
+
+          <article class="bg-hitam-aspal text-on-hitam-aspal border border-garis-gelap rounded-sm p-gutter-lg flex flex-col justify-between gap-gutter-md hover:border-merah-performa transition-colors">
+            <div>
+              <div class="flex items-center justify-between gap-gutter-sm mb-gutter-md">
+                <span class="font-label text-label-md uppercase tracking-wider px-gutter-sm py-gutter-xs bg-kuning-industri text-on-kuning-industri rounded-sm">NIAGA</span>
+                <span class="font-mono text-mono-md text-dark-on-surface-variant">S-308</span>
+              </div>
+              <div class="aspect-[4/3] bg-abu-gelap mb-gutter-md overflow-hidden">
+                <img src="S-308.jpeg" alt="S-308 Cargo Heavy 195R15C" class="w-full h-full object-cover">
+              </div>
+              <p class="font-body text-body-md text-dark-on-surface-variant">Cargo Heavy 195R15C</p>
+              <h3 class="font-headline text-headline-md uppercase text-putih-bersih">S-308 Cargo Heavy Duty</h3>
+              <p class="font-body text-body-md text-dark-on-surface-variant mt-gutter-xs">Truk Ringan 8-Ply • Ring 15"</p>
+            </div>
+            <div class="pt-gutter-md border-t border-garis-gelap">
+              <p class="font-label text-label-sm text-dark-on-surface-variant">Harga</p>
+              <p class="font-display text-headline-lg text-kuning-industri mb-gutter-md">Rp 1.150.000</p>
+              <button type="button" onclick="pilihProduk('S-308 Cargo Heavy Duty (195R15C)', 1150000)" class="chamfer-btn w-full py-gutter-sm px-gutter-md bg-merah-performa text-on-merah-performa font-headline text-label-lg uppercase tracking-wider hover:bg-putih-bersih hover:text-hitam-aspal transition-colors">
+                Pilih &amp; Bayar VA
+              </button>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- PEMBAYARAN VIRTUAL ACCOUNT (INTERAKTIF) -->
+    <section id="pembayaran-va" class="py-section-md bg-abu-terang border-b border-garis-batas">
+      <div class="max-w-[1280px] mx-auto px-gutter-md md:px-page-margin grid grid-cols-1 lg:grid-cols-12 gap-gutter-xl items-start">
+        <!-- Kiri: Ringkasan Pesanan & Pilih Bank VA -->
+        <div class="lg:col-span-6 bg-putih-bersih border border-garis-batas rounded-sm p-gutter-lg md:p-gutter-xl flex flex-col gap-gutter-lg">
+          <div>
+            <span class="font-label text-label-md uppercase text-merah-performa tracking-widest">CHECKOUT PEMBAYARAN RESMI</span>
+            <h2 class="font-display text-display-md-mobile md:text-display-md uppercase text-hitam-pekat mt-gutter-xs">
+              VIRTUAL ACCOUNT PEMBAYARAN
+            </h2>
+          </div>
+
+          <div class="flex flex-col gap-gutter-md">
+            <label class="flex flex-col gap-gutter-xs">
+              <span class="font-label text-label-md uppercase text-abu-teks">Produk Dipilih</span>
+              <select id="vaProductSelect" class="w-full h-10 rounded-sm border border-garis-batas bg-abu-terang px-gutter-md text-body-md text-hitam-pekat focus:border-merah-performa focus:ring-1 focus:ring-merah-performa">
+                <option value="345000">SB-117 Street Enduro (110/80-17) — Rp 345.000</option>
+                <option value="215000">SC-109 Urban Grip (90/90-14) — Rp 215.000</option>
+                <option value="185000">SA-281 Terra MTB (27.5 x 2.25) — Rp 185.000</option>
+                <option value="1150000">S-308 Cargo Heavy (195R15C) — Rp 1.150.000</option>
+              </select>
+            </label>
+
+            <div class="grid grid-cols-1 sm:grid-cols-2 gap-gutter-md">
+              <label class="flex flex-col gap-gutter-xs">
+                <span class="font-label text-label-md uppercase text-abu-teks">Jumlah (Unit)</span>
+                <input id="vaQtyInput" type="number" min="1" value="2" class="w-full h-10 rounded-sm border border-garis-batas bg-abu-terang px-gutter-md text-body-md text-hitam-pekat tabular-nums focus:border-merah-performa focus:ring-1 focus:ring-merah-performa">
+              </label>
+
+              <label class="flex flex-col gap-gutter-xs">
+                <span class="font-label text-label-md uppercase text-abu-teks">Bank Virtual Account</span>
+                <select id="vaBankSelect" class="w-full h-10 rounded-sm border border-garis-batas bg-abu-terang px-gutter-md text-body-md text-hitam-pekat focus:border-merah-performa focus:ring-1 focus:ring-merah-performa">
+                  <option value="88012">BCA Virtual Account</option>
+                  <option value="89508">Mandiri Virtual Account</option>
+                  <option value="77001">BRI BRIVA</option>
+                  <option value="82100">BNI Virtual Account</option>
+                </select>
+              </label>
+            </div>
+          </div>
+
+          <div class="pt-gutter-md border-t border-garis-batas flex items-center justify-between">
+            <span class="font-title text-title-md text-abu-teks">Total Tagihan</span>
+            <span id="vaTotalDisplay" class="font-display text-headline-lg text-merah-performa tabular-nums">Rp 690.000</span>
+          </div>
+        </div>
+
+        <!-- Kanan: Kartu Nomor Virtual Account & Cara Bayar -->
+        <div class="lg:col-span-6 bg-hitam-aspal text-on-hitam-aspal border border-garis-gelap rounded-sm p-gutter-lg md:p-gutter-xl flex flex-col gap-gutter-lg">
+          <div class="flex items-center justify-between border-b border-garis-gelap pb-gutter-md">
+            <div>
+              <span class="font-label text-label-md uppercase text-kuning-industri">KODE PEMBAYARAN OTOMATIS</span>
+              <h3 id="vaBankTitle" class="font-headline text-headline-md uppercase text-putih-bersih mt-gutter-xs">BCA VIRTUAL ACCOUNT</h3>
+            </div>
+            <span class="px-gutter-sm py-gutter-xs bg-merah-performa text-on-merah-performa font-label text-label-md uppercase rounded-sm shrink-0">AKTIF 24 JAM</span>
+          </div>
+
+          <div class="bg-abu-gelap border border-garis-gelap rounded-sm p-gutter-lg flex flex-col sm:flex-row sm:items-center justify-between gap-gutter-md">
+            <div class="flex flex-col gap-gutter-xs">
+              <span class="font-label text-label-md uppercase text-dark-on-surface-variant">Nomor Virtual Account</span>
+              <span id="vaNumberDisplay" class="font-mono text-headline-md text-kuning-industri tabular-nums">88012 0811 2472 2038</span>
+            </div>
+            <button id="copyVaBtn" type="button" class="chamfer-btn px-gutter-md py-gutter-sm bg-merah-performa text-on-merah-performa font-headline text-label-lg uppercase tracking-wider hover:bg-putih-bersih hover:text-hitam-aspal transition-colors shrink-0">
+              Salin Nomor VA
+            </button>
+          </div>
+
+          <div class="flex flex-col gap-gutter-xs font-body text-body-md text-dark-on-surface-variant">
+            <span class="font-label text-label-md uppercase text-putih-bersih">Panduan Pembayaran:</span>
+            <p>1. Buka aplikasi Mobile Banking atau ATM bank pilihan Anda, lalu pilih menu Transfer &gt; Virtual Account.</p>
+            <p>2. Masukkan Nomor Virtual Account di atas dan pastikan nama penerima tertera <strong class="text-putih-bersih">PT Industri Karet Swallow</strong>.</p>
+            <p>3. Konfirmasi nominal tagihan; resi pengiriman dan faktur resmi terbit otomatis setelah pembayaran terverifikasi.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- DI MANA PRODUK INI BISA DIDAPATKAN -->
+    <section id="lokasi-pembelian" class="py-section-md bg-putih-bersih">
+      <div class="max-w-[1280px] mx-auto px-gutter-md md:px-page-margin">
+        <div class="mb-gutter-xl">
+          <span class="font-label text-label-md uppercase text-merah-performa tracking-widest">SALURAN DISTRIBUSI RESMI</span>
+          <h2 class="font-display text-display-md-mobile md:text-display-md uppercase text-hitam-pekat mt-gutter-xs">
+            DI MANA PRODUK Swallow TIRE BISA DIDAPATKAN?
+          </h2>
+        </div>
+
+        <div class="grid grid-cols-1 md:grid-cols-3 gap-gutter-lg items-stretch">
+          <!-- Saluran 1: Bengkel & Toko Resmi -->
+          <div class="bg-abu-terang border border-garis-batas border-t-4 border-t-merah-performa rounded-sm p-gutter-lg flex flex-col gap-gutter-sm">
+            <span class="material-symbols-outlined text-merah-performa text-headline-lg">storefront</span>
+            <h3 class="font-headline text-headline-md uppercase text-hitam-pekat">1. Bengkel &amp; Toko Ban Resmi</h3>
+            <p class="font-body text-body-md text-abu-teks">
+              Tersedia di lebih dari 2.500+ toko ban, bengkel motor, dan distributor suku cadang resmi di 34 provinsi Indonesia lengkap dengan layanan pemasangan langsung.
+            </p>
+          </div>
+
+          <!-- Saluran 2: Marketplace Official Store -->
+          <div class="bg-abu-terang border border-garis-batas border-t-4 border-t-kuning-industri rounded-sm p-gutter-lg flex flex-col gap-gutter-sm">
+            <span class="material-symbols-outlined text-merah-performa text-headline-lg">shopping_bag</span>
+            <h3 class="font-headline text-headline-md uppercase text-hitam-pekat">2. Official Store Marketplace</h3>
+            <p class="font-body text-body-md text-abu-teks">
+              Pembelian eceran (B2C) bergaransi keaslian pabrik dapat dipesan melalui Swallow Tire Official Store di Tokopedia, Shopee Mall, dan Blibli dengan pengiriman ke seluruh Indonesia.
+            </p>
+          </div>
+
+          <!-- Saluran 3: Pemesanan Pabrik / Grosir B2B -->
+          <div class="bg-abu-terang border border-garis-batas border-t-4 border-t-hitam-aspal rounded-sm p-gutter-lg flex flex-col gap-gutter-sm">
+            <span class="material-symbols-outlined text-merah-performa text-headline-lg">warehouse</span>
+            <h3 class="font-headline text-headline-md uppercase text-hitam-pekat">3. Pemesanan Grosir &amp; Pabrik (B2B)</h3>
+            <p class="font-body text-body-md text-abu-teks">
+              Untuk kebutuhan armada logistik, perkebunan, tambang (OTR), dan kemitraan toko, hubungi kantor pusat PT Industri Karet Swallow di Medan atau gudang hub Jakarta &amp; Surabaya.
+            </p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <div id="modalVA" class="fixed inset-0 z-[60] hidden items-center justify-center bg-hitam-aspal/75 p-gutter-md">
+      <div class="w-full max-w-md rounded-sm border border-garis-gelap bg-hitam-aspal text-on-hitam-aspal p-gutter-lg shadow-2xl">
+        <div class="flex items-center justify-between border-b border-garis-gelap pb-gutter-sm mb-gutter-md">
+          <h3 class="font-headline text-headline-md uppercase tracking-wide">Pembayaran Virtual Account</h3>
+          <button type="button" onclick="tutupModalVA()" aria-label="Tutup modal" class="text-dark-on-surface-variant hover:text-putih-bersih text-title-lg leading-none">&times;</button>
+        </div>
+        <p class="font-body text-body-md text-dark-on-surface-variant">Produk dipilih:</p>
+        <p id="vaNamaProduk" class="font-title text-title-md text-putih-bersih mb-gutter-sm">-</p>
+        <p class="font-body text-body-md text-dark-on-surface-variant">Total Tagihan:</p>
+        <p id="vaTotalHarga" class="font-display text-headline-lg text-kuning-industri mb-gutter-md">Rp 0</p>
+        <div class="bg-abu-gelap border border-garis-gelap p-gutter-md mb-gutter-lg">
+          <p class="font-label text-label-sm uppercase tracking-wider text-dark-on-surface-variant mb-gutter-xs">Nomor Virtual Account</p>
+          <p id="vaNomor" class="font-mono text-title-lg text-kuning-industri tracking-wider">-</p>
+        </div>
+        <button type="button" onclick="tutupModalVA()" class="chamfer-btn w-full py-gutter-sm px-gutter-md bg-merah-performa text-on-merah-performa font-headline text-label-lg uppercase tracking-wider hover:bg-putih-bersih hover:text-hitam-aspal transition-colors">
+          Selesai
+        </button>
+      </div>
+    </div>
+  </main>
+
+  <!-- FOOTER KORPORAT LENGKAP (SHELL PARITY) -->
+  <footer class="bg-hitam-aspal text-on-hitam-aspal pt-section-md pb-gutter-xl border-t-4 border-merah-performa">
+    <div class="max-w-[1280px] mx-auto px-gutter-md md:px-page-margin">
+      <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-gutter-xl pb-gutter-xl border-b border-garis-gelap">
+        <div class="flex flex-col gap-gutter-md">
+          <div class="flex items-center gap-gutter-sm">
+            <div class="w-8 h-8 bg-merah-performa rounded-sm flex items-center justify-center font-display text-title-lg text-on-merah-performa shrink-0">D</div>
+            <span class="font-display text-headline-md uppercase text-putih-bersih">PT Industri Karet Deli</span>
+          </div>
+          <p class="font-body text-body-md text-dark-on-surface-variant text-balance">
+            Produsen ban dan produk karet berstandar internasional sejak 1956. Melayani pasar domestik dan ekspor B2B di lebih dari 50 negara.
+          </p>
+          <div class="font-body text-body-md text-dark-on-surface-variant flex flex-col gap-gutter-xs">
+            <span>Jl. K.L. Yos Sudarso Km 8,3 Medan 20241, Indonesia</span>
+            <span class="font-mono text-mono-md text-putih-bersih">+62 (61) 661-2244</span>
+          </div>
+        </div>
+
+        <div class="flex flex-col gap-gutter-md">
+          <h3 class="font-headline text-headline-md uppercase text-putih-bersih">Kategori Produk</h3>
+          <ul class="flex flex-col gap-gutter-sm font-body text-body-md text-dark-on-surface-variant">
+            <li><a href="KatalogProduk.html" class="hover:text-merah-performa transition-colors">Ban Sepeda Motor (Sport / Matic / Trail)</a></li>
+            <li><a href="KatalogProduk.html" class="hover:text-merah-performa transition-colors">Ban Sepeda (MTB / Road / E-Bike)</a></li>
+            <li><a href="KatalogProduk.html" class="hover:text-merah-performa transition-colors">Ban Komersial &amp; Truk Ringan</a></li>
+            <li><a href="KatalogProduk.html" class="hover:text-merah-performa transition-colors">Ban Industri, Pertanian &amp; OTR</a></li>
+          </ul>
+        </div>
+
+        <div class="flex flex-col gap-gutter-md">
+          <h3 class="font-headline text-headline-md uppercase text-putih-bersih">Layanan &amp; Katalog</h3>
+          <ul class="flex flex-col gap-gutter-sm font-body text-body-md text-dark-on-surface-variant">
+            <li><a href="../beranda-utama/BerandaUtama.html#tire-finder" class="hover:text-merah-performa transition-colors">Pencari Ban (Tire Finder)</a></li>
+            <li><a href="../beranda-utama/BerandaUtama.html#dealer" class="hover:text-merah-performa transition-colors">Temukan Dealer Terdekat</a></li>
+            <li><a href="../video-iklan/VideoIklan.html" class="hover:text-merah-performa transition-colors">Galeri Video Iklan</a></li>
+            <li><a href="#pembayaran-va" class="hover:text-merah-performa transition-colors">Pembayaran Virtual Account</a></li>
+          </ul>
+        </div>
+
+        <div class="flex flex-col gap-gutter-md">
+          <h3 class="font-headline text-headline-md uppercase text-putih-bersih">Terhubung Bersama Kami</h3>
+          <p class="font-body text-body-md text-dark-on-surface-variant text-balance">
+            Ikuti pembaruan produk terbaru, jadwal kejuaraan otomotif, dan tips perawatan ban.
+          </p>
+          <span class="font-mono text-mono-md text-dark-on-surface-variant">cs@Swallowtire-industrial.co.id</span>
+        </div>
+      </div>
+
+      <div class="pt-gutter-lg flex flex-col sm:flex-row items-center justify-between gap-gutter-sm font-body text-body-md text-dark-on-surface-variant">
+        <span>© 2026 PT Industri Karet Deli. Seluruh Hak Cipta Dilindungi.</span>
+        <div class="flex items-center gap-gutter-md">
+          <a href="../beranda-utama/BerandaUtama.html#kontak" class="hover:text-putih-bersih">Kebijakan Privasi</a>
+          <a href="../beranda-utama/BerandaUtama.html#kontak" class="hover:text-putih-bersih">Syarat &amp; Ketentuan</a>
+        </div>
+      </div>
+    </div>
+  </footer>
+
+  <script>
+    const mobileMenuBtn = document.getElementById('mobileMenuBtn');
+    const mobileMenuDrawer = document.getElementById('mobileMenuDrawer');
+    mobileMenuBtn?.addEventListener('click', () => mobileMenuDrawer.classList.toggle('hidden'));
+
+    const localHosts = ['localhost', '127.0.0.1', '::1'];
+    const isHosted = ['http:', 'https:'].includes(window.location.protocol)
+      && !localHosts.includes(window.location.hostname);
+    const catalogUrl = isHosted ? window.location.href : '';
+    const catalogQrLink = document.getElementById('catalogQrLink');
+    const catalogQrCode = document.getElementById('catalogQrCode');
+    const catalogQrUnavailable = document.getElementById('catalogQrUnavailable');
+    const catalogUrlDisplay = document.getElementById('catalogUrlDisplay');
+    const copyWebUrlBtn = document.getElementById('copyWebUrlBtn');
+
+    if (catalogUrl) {
+      catalogQrLink.href = catalogUrl;
+      catalogQrCode.src = 'https://api.qrserver.com/v1/create-qr-code/?size=192x192&format=svg&data=' + encodeURIComponent(catalogUrl);
+      catalogQrCode.classList.remove('hidden');
+      catalogQrUnavailable.classList.add('hidden');
+      catalogUrlDisplay.textContent = catalogUrl;
+    } else {
+      catalogQrLink.removeAttribute('href');
+      catalogQrCode.classList.add('hidden');
+      catalogQrUnavailable.classList.remove('hidden');
+      catalogQrUnavailable.classList.add('flex');
+      catalogUrlDisplay.textContent = 'Publikasikan situs agar QR bisa dipindai';
+      copyWebUrlBtn.disabled = true;
+      copyWebUrlBtn.textContent = 'Tersedia setelah hosting';
+    }
+
+    catalogQrCode.addEventListener('error', () => {
+      catalogQrCode.classList.add('hidden');
+      catalogQrUnavailable.classList.remove('hidden');
+      catalogQrUnavailable.classList.add('flex');
+      catalogQrUnavailable.textContent = 'QR gagal dimuat';
+    });
+
+    // Category filter
+    document.querySelectorAll('.cat-filter-btn').forEach(btn => {
+      btn.addEventListener('click', () => {
+        const filter = btn.dataset.filter;
+        document.querySelectorAll('.cat-filter-btn').forEach(b => {
+          b.classList.remove('bg-merah-performa', 'text-on-merah-performa');
+          b.classList.add('bg-abu-terang', 'text-hitam-pekat');
+        });
+        btn.classList.remove('bg-abu-terang', 'text-hitam-pekat');
+        btn.classList.add('bg-merah-performa', 'text-on-merah-performa');
+
+        document.querySelectorAll('.product-item').forEach(item => {
+          if (filter === 'all' || item.dataset.cat === filter) {
+            item.classList.remove('hidden');
+          } else {
+            item.classList.add('hidden');
+          }
+        });
+      });
+    });
+
+    // Virtual Account calculator
+    const vaProductSelect = document.getElementById('vaProductSelect');
+    const vaQtyInput = document.getElementById('vaQtyInput');
+    const vaBankSelect = document.getElementById('vaBankSelect');
+    const vaTotalDisplay = document.getElementById('vaTotalDisplay');
+    const vaBankTitle = document.getElementById('vaBankTitle');
+    const vaNumberDisplay = document.getElementById('vaNumberDisplay');
+
+    function updateVA() {
+      const price = Number(vaProductSelect.value || 0);
+      const qty = Math.max(1, Number(vaQtyInput.value || 1));
+      const total = price * qty;
+      vaTotalDisplay.textContent = 'Rp ' + total.toLocaleString('id-ID');
+      const bankCode = vaBankSelect.value;
+      const bankLabel = vaBankSelect.options[vaBankSelect.selectedIndex].text.toUpperCase();
+      vaBankTitle.textContent = bankLabel;
+      vaNumberDisplay.textContent = bankCode + ' 0811 2472 2038';
+    }
+    vaProductSelect?.addEventListener('change', updateVA);
+    vaQtyInput?.addEventListener('input', updateVA);
+    vaBankSelect?.addEventListener('change', updateVA);
+
+    document.querySelectorAll('.select-va-btn').forEach(btn => {
+      btn.addEventListener('click', () => {
+        vaProductSelect.value = btn.dataset.price;
+        updateVA();
+        document.getElementById('pembayaran-va').scrollIntoView({ behavior: 'smooth' });
+      });
+    });
+
+    document.getElementById('copyVaBtn')?.addEventListener('click', (e) => {
+      e.target.textContent = 'Tersalin!';
+      setTimeout(() => { e.target.textContent = 'Salin Nomor VA'; }, 1500);
+    });
+
+    document.getElementById('copyWebUrlBtn')?.addEventListener('click', async (e) => {
+      const button = e.currentTarget;
+      if (!catalogUrl) return;
+      try {
+        await navigator.clipboard.writeText(catalogUrl);
+        button.textContent = 'Tautan Disalin!';
+      } catch (error) {
+        console.error('Gagal menyalin tautan katalog:', error);
+        button.textContent = 'Gagal Menyalin';
+      }
+      setTimeout(() => { button.textContent = 'Salin Tautan'; }, 1500);
+    });
+  </script>
+
+  <script>
+    function pilihProduk(namaProduk, harga) {
+      const modal = document.getElementById('modalVA');
+      const elNama = document.getElementById('vaNamaProduk');
+      const elHarga = document.getElementById('vaTotalHarga');
+      const elNomor = document.getElementById('vaNomor');
+
+      const nomorVA = '8808' + Math.floor(100000000000 + Math.random() * 900000000000);
+      elNama.textContent = namaProduk;
+      elHarga.textContent = 'Rp ' + Number(harga).toLocaleString('id-ID');
+      elNomor.textContent = nomorVA;
+
+      modal.classList.remove('hidden');
+      modal.classList.add('flex');
+    }
+
+    function tutupModalVA() {
+      const modal = document.getElementById('modalVA');
+      modal.classList.add('hidden');
+      modal.classList.remove('flex');
+    }
+  </script>
+
+</body></html>
