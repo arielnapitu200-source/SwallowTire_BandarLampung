@@ -183,9 +183,9 @@ if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
           <span data-design-text-token="label-lg" class="text-label-lg">Cari Ban</span>
         </a>
 
-        <div class="hidden sm:flex items-center border border-garis-gelap rounded-sm overflow-hidden shrink-0">
-          <button type="button" data-lang="ID" class="lang-btn px-gutter-sm py-gutter-xs bg-merah-performa text-on-merah-performa font-label text-label-md uppercase">ID</button>
-          <button type="button" data-lang="EN" class="lang-btn px-gutter-sm py-gutter-xs bg-abu-gelap text-dark-on-surface-variant font-label text-label-md uppercase hover:text-putih-bersih">EN</button>
+        <div class="lang-switcher hidden sm:flex items-center border border-garis-gelap rounded-sm overflow-hidden shrink-0">
+          <button type="button" data-lang="id" aria-pressed="true" class="lang-btn px-gutter-sm py-gutter-xs bg-merah-performa text-on-merah-performa font-label text-label-md uppercase">ID</button>
+          <button type="button" data-lang="en" aria-pressed="false" class="lang-btn px-gutter-sm py-gutter-xs bg-abu-gelap text-dark-on-surface-variant font-label text-label-md uppercase hover:text-putih-bersih">EN</button>
         </div>
 
         <button id="mobileMenuBtn" type="button" aria-label="Buka menu navigasi" class="lg:hidden inline-flex items-center justify-center w-10 h-10 rounded-sm border border-garis-gelap bg-abu-gelap text-putih-bersih shrink-0">
@@ -214,6 +214,10 @@ if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
         <a href="#dealer" class="font-label text-label-md uppercase text-dark-on-surface-variant py-gutter-xs border-b border-garis-gelap">Jaringan Dealer</a>
         <a href="#berita" class="font-label text-label-md uppercase text-dark-on-surface-variant py-gutter-xs border-b border-garis-gelap">Berita</a>
         <a href="#kontak" class="font-label text-label-md uppercase text-dark-on-surface-variant py-gutter-xs">Hubungi Kami</a>
+        <div class="lang-switcher flex items-center self-start border border-garis-gelap rounded-sm overflow-hidden mt-gutter-sm">
+          <button type="button" data-lang="id" aria-pressed="true" class="lang-btn px-gutter-sm py-gutter-xs font-label text-label-md uppercase">ID</button>
+          <button type="button" data-lang="en" aria-pressed="false" class="lang-btn px-gutter-sm py-gutter-xs font-label text-label-md uppercase">EN</button>
+        </div>
       </nav>
     </div>
   </header>
@@ -239,6 +243,10 @@ if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
 
           <p id="heroSubtitle" class="font-body text-body-lg text-dark-on-surface-variant max-w-prose text-pretty" data-design-text-token="body-lg">
             Menghadirkan presisi rekayasa kompon karet untuk sepeda motor, sepeda, kendaraan komersial, hingga alat berat industri. Dipercaya di lebih dari 50 negara dengan sertifikasi SNI, DOT, E-Mark, dan ISO.
+          </p>
+
+          <p class="font-body text-body-md md:text-body-lg leading-relaxed text-putih-bersih/90 max-w-2xl text-pretty border-l-2 border-merah-performa pl-gutter-md">
+            Rasakan semangat petualangan di jalan raya bersama SWALLOW, merek ban motor yang dibangun di atas warisan panjang keunggulan dalam bidang manufaktur.
           </p>
 
           <div class="flex flex-wrap items-center gap-gutter-md pt-gutter-sm">
@@ -971,18 +979,6 @@ if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
     quickSearchToggle?.addEventListener('click', () => quickSearchBar.classList.toggle('hidden'));
     closeQuickSearch?.addEventListener('click', () => quickSearchBar.classList.add('hidden'));
 
-    // Language switcher state
-    document.querySelectorAll('.lang-btn').forEach(btn => {
-      btn.addEventListener('click', () => {
-        document.querySelectorAll('.lang-btn').forEach(b => {
-          b.classList.remove('bg-merah-performa', 'text-on-merah-performa');
-          b.classList.add('bg-abu-gelap', 'text-dark-on-surface-variant');
-        });
-        btn.classList.remove('bg-abu-gelap', 'text-dark-on-surface-variant');
-        btn.classList.add('bg-merah-performa', 'text-on-merah-performa');
-      });
-    });
-
     // Hero Slider
     const slides = [
       {
@@ -1055,5 +1051,5 @@ if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
     document.getElementById('modalFindDealer')?.addEventListener('click', () => specModal.classList.add('hidden'));
   </script>
 
-
+  <script src="lang.js"></script>
 </body></html>

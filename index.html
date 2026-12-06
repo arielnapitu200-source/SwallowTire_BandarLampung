@@ -183,9 +183,9 @@ if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
           <span data-design-text-token="label-lg" class="text-label-lg">Cari Ban</span>
         </a>
 
-        <div class="hidden sm:flex items-center border border-garis-gelap rounded-sm overflow-hidden shrink-0">
-          <button type="button" data-lang="ID" class="lang-btn px-gutter-sm py-gutter-xs bg-merah-performa text-on-merah-performa font-label text-label-md uppercase">ID</button>
-          <button type="button" data-lang="EN" class="lang-btn px-gutter-sm py-gutter-xs bg-abu-gelap text-dark-on-surface-variant font-label text-label-md uppercase hover:text-putih-bersih">EN</button>
+        <div class="lang-switcher hidden sm:flex items-center border border-garis-gelap rounded-sm overflow-hidden shrink-0">
+          <button type="button" data-lang="id" aria-pressed="true" class="lang-btn px-gutter-sm py-gutter-xs bg-merah-performa text-on-merah-performa font-label text-label-md uppercase">ID</button>
+          <button type="button" data-lang="en" aria-pressed="false" class="lang-btn px-gutter-sm py-gutter-xs bg-abu-gelap text-dark-on-surface-variant font-label text-label-md uppercase hover:text-putih-bersih">EN</button>
         </div>
 
         <button id="mobileMenuBtn" type="button" aria-label="Buka menu navigasi" class="lg:hidden inline-flex items-center justify-center w-10 h-10 rounded-sm border border-garis-gelap bg-abu-gelap text-putih-bersih shrink-0">
@@ -205,6 +205,10 @@ if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
         <a href="Cover.html" class="font-label text-label-md uppercase text-dark-on-surface-variant py-gutter-xs border-b border-garis-gelap">Jaringan Dealer</a>
         <a href="Cover.html" class="font-label text-label-md uppercase text-dark-on-surface-variant py-gutter-xs border-b border-garis-gelap">Berita</a>
         <a href="Cover.html" class="font-label text-label-md uppercase text-dark-on-surface-variant py-gutter-xs">Hubungi Kami</a>
+        <div class="lang-switcher flex items-center self-start border border-garis-gelap rounded-sm overflow-hidden mt-gutter-sm">
+          <button type="button" data-lang="id" aria-pressed="true" class="lang-btn px-gutter-sm py-gutter-xs font-label text-label-md uppercase">ID</button>
+          <button type="button" data-lang="en" aria-pressed="false" class="lang-btn px-gutter-sm py-gutter-xs font-label text-label-md uppercase">EN</button>
+        </div>
       </nav>
     </div>
   </header>
@@ -242,6 +246,7 @@ if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
                 <span id="mainVideoDuration" class="px-gutter-sm py-gutter-xs bg-hitam-aspal/90 text-putih-bersih font-mono text-mono-md rounded-sm tabular-nums">02:53</span>
               </div>
             </div>
+            <p id="videoPlaybackStatus" class="hidden px-gutter-md py-gutter-xs font-body text-body-sm text-merah-performa" role="status" aria-live="polite"></p>
 
             <!-- Active Video Description -->
             <div class="p-gutter-lg flex flex-col gap-gutter-xs">
@@ -264,7 +269,7 @@ if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
               </p>
               <div class="bg-hitam-aspal border border-garis-gelap rounded-sm p-gutter-md flex flex-col gap-gutter-xs">
                 <span class="font-label text-label-md uppercase text-kuning-industri">SPESIFIKASI VIDEO</span>
-                <span class="font-mono text-mono-md text-putih-bersih">Resolusi: 1920 × 1080 (16:9)</span>
+                <span class="font-mono text-mono-md text-putih-bersih">Resolusi: 1280 × 720 (16:9)</span>
                 <span class="font-mono text-mono-md text-dark-on-surface-variant">Format: MP4 / H.264 / WebM</span>
               </div>
             </div>
@@ -408,6 +413,11 @@ if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
 
     const mainVideoPlayer = document.getElementById('mainVideoPlayer');
     const mainVideoDuration = document.getElementById('mainVideoDuration');
+    const videoPlaybackStatus = document.getElementById('videoPlaybackStatus');
+    const initialVideoSource = mainVideoPlayer.getAttribute('src');
+    const supportsMp4Playback = mainVideoPlayer.canPlayType('video/mp4') !== '';
+    let activeVideoSource = initialVideoSource;
+    let usingWebmFallback = false;
 
     function formatVideoDuration(seconds) {
       if (!Number.isFinite(seconds)) return '--:--';
@@ -416,7 +426,44 @@ if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
       return `${String(minutes).padStart(2, '0')}:${String(remainingSeconds).padStart(2, '0')}`;
     }
 
+    function getWebmFallback(source) {
+      return source.replace(/\.mp4(?=([?#]|$))/i, '.webm');
+    }
+
+    function setVideoPlaybackStatus(message) {
+      videoPlaybackStatus.textContent = message;
+      videoPlaybackStatus.classList.toggle('hidden', !message);
+    }
+
+    function loadVideoSource(source) {
+      activeVideoSource = source;
+      const fallbackSource = getWebmFallback(source);
+      usingWebmFallback = fallbackSource !== source && !supportsMp4Playback;
+      setVideoPlaybackStatus(usingWebmFallback ? 'Mencoba format video alternatif.' : '');
+      mainVideoPlayer.src = usingWebmFallback ? fallbackSource : source;
+      mainVideoPlayer.load();
+    }
+
+    mainVideoPlayer.addEventListener('error', () => {
+      if (usingWebmFallback) {
+        setVideoPlaybackStatus('Video tidak dapat diputar di browser ini. Periksa format dan file video.');
+        return;
+      }
+
+      const fallbackSource = getWebmFallback(activeVideoSource);
+      if (fallbackSource === activeVideoSource || mainVideoPlayer.error?.code !== 4) {
+        setVideoPlaybackStatus('Video tidak dapat diputar di browser ini. Periksa format dan file video.');
+        return;
+      }
+
+      usingWebmFallback = true;
+      setVideoPlaybackStatus('Mencoba format video alternatif.');
+      mainVideoPlayer.src = fallbackSource;
+      mainVideoPlayer.load();
+    });
+
     mainVideoPlayer.addEventListener('loadedmetadata', () => {
+      setVideoPlaybackStatus('');
       const duration = formatVideoDuration(mainVideoPlayer.duration);
       mainVideoDuration.textContent = duration;
       document.querySelectorAll('.video-card[data-video-src] .video-card-duration').forEach(element => {
@@ -424,11 +471,12 @@ if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
       });
     });
 
+    loadVideoSource(initialVideoSource);
+
     document.querySelectorAll('.video-card').forEach(card => {
       card.addEventListener('click', () => {
         if (!card.dataset.videoSrc) return;
-        mainVideoPlayer.src = card.dataset.videoSrc;
-        mainVideoPlayer.load();
+        loadVideoSource(card.dataset.videoSrc);
         document.getElementById('mainVideoTitle').textContent = card.dataset.title;
         document.getElementById('mainVideoDesc').textContent = card.dataset.desc;
         document.getElementById('mainVideoTag').textContent = card.dataset.tag;
@@ -438,4 +486,5 @@ if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
   </script>
 
 
+  <script src="lang.js"></script>
 </body></html>

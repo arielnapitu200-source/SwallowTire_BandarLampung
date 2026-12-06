@@ -180,9 +180,9 @@ if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
           <span data-design-text-token="label-lg" class="text-label-lg">Bayar VA</span>
         </a>
 
-        <div class="hidden sm:flex items-center border border-garis-gelap rounded-sm overflow-hidden shrink-0">
-          <button type="button" data-lang="ID" class="lang-btn px-gutter-sm py-gutter-xs bg-merah-performa text-on-merah-performa font-label text-label-md uppercase">ID</button>
-          <button type="button" data-lang="EN" class="lang-btn px-gutter-sm py-gutter-xs bg-abu-gelap text-dark-on-surface-variant font-label text-label-md uppercase hover:text-putih-bersih">EN</button>
+        <div class="lang-switcher hidden sm:flex items-center border border-garis-gelap rounded-sm overflow-hidden shrink-0">
+          <button type="button" data-lang="id" aria-pressed="true" class="lang-btn px-gutter-sm py-gutter-xs bg-merah-performa text-on-merah-performa font-label text-label-md uppercase">ID</button>
+          <button type="button" data-lang="en" aria-pressed="false" class="lang-btn px-gutter-sm py-gutter-xs bg-abu-gelap text-dark-on-surface-variant font-label text-label-md uppercase hover:text-putih-bersih">EN</button>
         </div>
 
         <button id="mobileMenuBtn" type="button" aria-label="Buka menu navigasi" class="lg:hidden inline-flex items-center justify-center w-10 h-10 rounded-sm border border-garis-gelap bg-abu-gelap text-putih-bersih shrink-0">
@@ -202,6 +202,10 @@ if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
         <a href="Cover.html" class="font-label text-label-md uppercase text-dark-on-surface-variant py-gutter-xs border-b border-garis-gelap">Jaringan Dealer</a>
         <a href="Cover.html" class="font-label text-label-md uppercase text-dark-on-surface-variant py-gutter-xs border-b border-garis-gelap">Berita</a>
         <a href="Cover.html" class="font-label text-label-md uppercase text-dark-on-surface-variant py-gutter-xs">Hubungi Kami</a>
+        <div class="lang-switcher flex items-center self-start border border-garis-gelap rounded-sm overflow-hidden mt-gutter-sm">
+          <button type="button" data-lang="id" aria-pressed="true" class="lang-btn px-gutter-sm py-gutter-xs font-label text-label-md uppercase">ID</button>
+          <button type="button" data-lang="en" aria-pressed="false" class="lang-btn px-gutter-sm py-gutter-xs font-label text-label-md uppercase">EN</button>
+        </div>
       </nav>
     </div>
   </header>
@@ -781,4 +785,5 @@ if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
     }
   </script>
 
+  <script src="lang.js"></script>
 </body></html>

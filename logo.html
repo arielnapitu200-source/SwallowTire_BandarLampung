@@ -45,9 +45,19 @@
       color: #ed1c24;
       transform: skewX(-6deg);
     }
+
+    .language-switcher--floating {
+      position: fixed;
+      top: 16px;
+      right: 16px;
+    }
   </style>
 </head>
 <body>
+  <div class="lang-switcher language-switcher--floating">
+    <button type="button" data-lang="id" aria-pressed="true" class="lang-btn">ID</button>
+    <button type="button" data-lang="en" aria-pressed="false" class="lang-btn">EN</button>
+  </div>
   <div class="swallow-logo" aria-label="SWALLOW">
     <!-- Emblem Lingkaran & Burung -->
     <svg class="swallow-emblem" viewBox="0 0 120 120" fill="none" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Logo Swallow">
@@ -83,5 +93,6 @@
     <!-- Teks SWALLOW -->
     <span class="swallow-wordmark">SWALLOW</span>
   </div>
+  <script src="lang.js"></script>
 </body>
 </html>
